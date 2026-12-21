@@ -4,19 +4,19 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0be32b3c7ea700d7ee492a13499a005a",
+    "content-hash": "8884963d959f746c06b13255ff522fe7",
     "packages": [
         {
-            "name": "deeplcom/deepl-php",
+            "name": "deepl/deepl-php",
             "version": "v1.11.1",
             "source": {
                 "type": "git",
-                "url": "https://github.com/DeepLcom/deepl-php.git",
+                "url": "https://github.com/DeepL/deepl-php.git",
                 "reference": "004cf73864e8547ece7e49a2b08ed7a2d6672d9c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/DeepLcom/deepl-php/zipball/004cf73864e8547ece7e49a2b08ed7a2d6672d9c",
+                "url": "https://api.github.com/repos/DeepL/deepl-php/zipball/004cf73864e8547ece7e49a2b08ed7a2d6672d9c",
                 "reference": "004cf73864e8547ece7e49a2b08ed7a2d6672d9c",
                 "shasum": ""
             },
@@ -64,8 +64,8 @@
                 "translator"
             ],
             "support": {
-                "issues": "https://github.com/DeepLcom/deepl-php/issues",
-                "source": "https://github.com/DeepLcom/deepl-php/tree/v1.11.1"
+                "issues": "https://github.com/DeepL/deepl-php/issues",
+                "source": "https://github.com/DeepL/deepl-php/tree/v1.11.1"
             },
             "time": "2025-01-17T09:36:14+00:00"
         },

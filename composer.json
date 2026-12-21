@@ -43,7 +43,7 @@
         "ext-json": "*",
         "ext-pdo": "*",
         "ext-simplexml": "*",
-        "deeplcom/deepl-php": "^1.2",
+        "deepl/deepl-php": "^1.2",
         "google/cloud-translate": "^1.12",
         "orhanerday/open-ai": "^5.1",
         "symfony/console": "*",
