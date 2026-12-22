@@ -10,6 +10,10 @@ using the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 - Improved the performance of `TranslationSet::getAllTranslationIDs()` from O(n^2) to O(n). With 10,000 keys in 5 locales the method drops from 1109 ms to 1.50 ms (738x).
 - The structure validation is now twice as fast, because every translation key is only tested once (see the fix below). With 10,000 keys in 5 locales it drops from 66 ms to 31 ms.
 
+### Changed
+
+- Replaced the abandoned package `deeplcom/deepl-php` with `deepl/deepl-php`, its new name on Packagist. It is the same library with the same `DeepL\` namespace, so Composer no longer warns that the package is abandoned.
+
 ### Fixed
 
 - Fixed the structure validation counting every valid translation key twice. A set with 10,000 keys in 5 locales reported 100,000 tests instead of 50,000. This was visible in the test counts of the JUnit and JSON reports, and it also doubled the memory usage of a validation run. The validation result itself (valid or invalid) was always correct.
